@@ -83,8 +83,9 @@ input, button{
 }
 
 .content{
-    width:75%;
-    padding:20px;
+    width:50%;
+    padding:12px;
+    text-align:center;
 }
 </style>
 
